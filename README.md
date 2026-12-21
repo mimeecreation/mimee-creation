@@ -2,4 +2,5 @@
 
 [Brand book 1.0](brand-book/)
 
-[2026-os rendelési riport](rendeles-riport-2026/)
+[2022–2026-os rendelési riport](rendeles-riport/)
+
